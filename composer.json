@@ -1,0 +1,13 @@
+{
+    "name": "service-container-interop/project",
+    "description": "The service-container-interop project.",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Paul M. Jones",
+            "email": "pmjones@pmjones.io"
+        }
+    ],
+    "require": {}
+}
